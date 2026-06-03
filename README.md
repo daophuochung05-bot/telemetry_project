@@ -1,26 +1,7 @@
 # Telemetry Project - ECU & Diagnostic System
 
 Dự án mô phỏng và chẩn đoán dữ liệu Telemetry của Hộp điều khiển động cơ (ECU) trên xe ô tô. Dự án bao gồm hai thành phần chính:
-1. **ECU Firmware Simulator (C/C++)**: Mô phỏng dữ liệu hành trình của xe (tốc độ, nhiệt độ động cơ, trạng thái túi khí, phanh, dây an toàn) và mã hóa dưới dạng chuỗi Hex gửi qua cổng Output tiêu chuẩn.
-2. **Diagnostic Tool (Python)**: Nhận luồng chuỗi Hex trực tiếp từ ECU, giải mã gói tin theo cấu trúc byte-level và ghi chép thông tin thời gian thực ra tệp CSV để phân tích.
-
----
-
-## 📂 Cấu trúc thư mục
-
-```text
-telemetry_project/
-├── data/
-│   └── telemetry_log.csv       # Tệp lưu trữ dữ liệu chẩn đoán dạng bảng
-├── diagnostic_tool/
-│   ├── main.py                 # Điểm khởi chạy bộ nhận và giải mã từ Standard Input
-│   └── parser.py               # Thư viện phân tách bit-field và cấu trúc gói tin
-├── ecu_firmware/
-│   ├── telemetry.h             # Định nghĩa struct gói tin (Packed) và Bit-fields
-│   ├── telemetry.c             # Hàm giả lập dữ liệu và serialize sang Hex
-│   ├── main.c                  # Luồng gửi dữ liệu liên tục sau mỗi giây
-│   └── ecu_program             # File chạy binary sau khi biên dịch
-└── README.md                   # Tài liệu hướng dẫn sử dụng (tệp này)
+1. **ECU Firmware Simulator (C/C++)**: Mô phỏng dữ liệu hành trình của xe (tốc độ, nhiệt độ động cơ, trạng thái túi k
 ```
 
 ---
